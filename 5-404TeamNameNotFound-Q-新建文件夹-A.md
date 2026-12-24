@@ -26,15 +26,15 @@ reliability and accuracy, without error.**
 8. Define what is symmetric and asymmetric encryption and tell me what part do they play in the TLS handshake. 
 9. Choose one of the CPU algorithms give me its definition, its type(preemptive or non-preemptive) and the advantage and disadvantage compared to other algorithms.
 10. Why many terminal share one clock,is it fast enough?  
-A:The clock is mannaged by the operating system.It's fast enough.
+A: The clock is mannaged by the operating system.It's fast enough.
 11. How a program become a process? Please simply describe the procedure(five steps).  
-A:1.Create a process.
+A: 1.Create a process.
 2.Allocate system resources.
 3.Load the program into memory.
 4.Initialize the process.
 5.Enter the ready queue and wait for CPU scheduling.
 12. How the socket and pipe work? Expalain the diffrence between these two and shared memory.  
-A:
+A: 
 -Pipe:Transfers data between processes through a data channel.
 -Socket:Allows processes to communicate locally or over a network.
 -Shared Memory:Allows multiple processes to access the same memory area.
